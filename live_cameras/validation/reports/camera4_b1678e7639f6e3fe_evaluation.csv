@@ -1,0 +1,14 @@
+image,slot_id,actual_label,actual_status,prediction,predicted_status,Result
+camera4_b1678e7639f6e3fe.png,1,0,Available,0,Available,Correct
+camera4_b1678e7639f6e3fe.png,2,0,Available,0,Available,Correct
+camera4_b1678e7639f6e3fe.png,3,0,Available,0,Available,Correct
+camera4_b1678e7639f6e3fe.png,4,0,Available,0,Available,Correct
+camera4_b1678e7639f6e3fe.png,5,0,Available,0,Available,Correct
+camera4_b1678e7639f6e3fe.png,6,0,Available,0,Available,Correct
+camera4_b1678e7639f6e3fe.png,7,0,Available,0,Available,Correct
+camera4_b1678e7639f6e3fe.png,8,1,Occupied,1,Occupied,Correct
+camera4_b1678e7639f6e3fe.png,9,0,Available,0,Available,Correct
+camera4_b1678e7639f6e3fe.png,10,0,Available,-1,Uncertain,Uncertain
+camera4_b1678e7639f6e3fe.png,11,0,Available,0,Available,Correct
+camera4_b1678e7639f6e3fe.png,12,0,Available,0,Available,Correct
+camera4_b1678e7639f6e3fe.png,13,0,Available,0,Available,Correct

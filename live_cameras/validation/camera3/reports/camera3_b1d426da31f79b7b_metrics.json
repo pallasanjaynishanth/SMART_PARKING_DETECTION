@@ -1,0 +1,14 @@
+{
+    "Total slots": 13,
+    "Correct predictions": 12,
+    "Incorrect predictions": 0,
+    "Uncertain predictions": 1,
+    "Overall match (%)": 92.31,
+    "Coverage (%)": 92.31,
+    "Accepted accuracy (%)": 100.0,
+    "Available recall (%)": 92.31,
+    "Occupied recall (%)": null,
+    "False vacancies": 0,
+    "False occupied": 0,
+    "Prediction time (s)": 5.422
+}

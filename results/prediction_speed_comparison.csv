@@ -1,0 +1,5 @@
+Model,Samples,Total Time (s),Time per Slot (ms),Slots per Second
+HOG + SVM,1500,4.183,2.7886,358.5971
+HOG + Random Forest,1500,3.2472,2.1648,461.9383
+MobileNetV2,1500,9.9007,6.6005,151.5045
+Proposed SmartPark AI,1500,9.5314,6.3543,157.3742

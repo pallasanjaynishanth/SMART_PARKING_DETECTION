@@ -1,0 +1,47 @@
+category,test_name,status,details
+File Integrity,app.py,PASS,File exists
+File Integrity,src/__init__.py,PASS,File exists
+File Integrity,src/parking_engine.py,PASS,File exists
+File Integrity,src/recovered_functions.py,PASS,File exists
+File Integrity,src/ui_components.py,PASS,File exists
+File Integrity,src/navigation_ui.py,PASS,File exists
+File Integrity,models/mobilenetv2_best.keras,PASS,File exists
+File Integrity,models/mobilenetv2_model.keras,PASS,File exists
+File Integrity,models/svm_model.joblib,PASS,File exists
+File Integrity,models/random_forest_model.joblib,PASS,File exists
+File Integrity,models/model_config.json,PASS,File exists
+File Integrity,models/final_hybrid_config.json,PASS,File exists
+File Integrity,navigation/navigation_config.json,PASS,File exists
+File Integrity,videos/parking_demo.mp4,PASS,File exists
+File Integrity,videos/smartpark_detected.mp4,PASS,File exists
+File Integrity,videos/smartpark_final.mp4,PASS,File exists
+File Integrity,results/video_occupancy_history.csv,PASS,File exists
+File Integrity,.streamlit/config.toml,PASS,File exists
+Syntax Testing,app.py,PASS,Valid Python syntax
+Syntax Testing,src/recovered_functions.py,PASS,Valid Python syntax
+Syntax Testing,src/__init__.py,PASS,Valid Python syntax
+Syntax Testing,src/parking_engine.py,PASS,Valid Python syntax
+Syntax Testing,src/ui_components.py,PASS,Valid Python syntax
+Syntax Testing,src/navigation_ui.py,PASS,Valid Python syntax
+Configuration,models/model_config.json,PASS,Valid JSON configuration
+Configuration,models/final_hybrid_config.json,PASS,Valid JSON configuration
+Configuration,navigation/navigation_config.json,PASS,Valid JSON configuration
+Dataset,Demo images available,PASS,30 images
+Dataset,Image and XML pairing,PASS,30 matched pairs
+Dataset,Expected demo dataset size,PASS,30 of 30 pairs
+Application Pages,Overview,PASS,Page branch verification
+Application Pages,Image Detection,PASS,Page branch verification
+Application Pages,Admin Dashboard,PASS,Page branch verification
+Application Pages,Driver Dashboard,PASS,Page branch verification
+Application Pages,Video Monitoring,PASS,Page branch verification
+Application Pages,Smart Navigation,PASS,Page branch verification
+Application Pages,Model Analytics,PASS,Page branch verification
+Application Pages,System Testing,PASS,Page branch verification
+Application Pages,About Project,PASS,Page branch verification
+Video Monitoring,Expected frame count,PASS,60 frames
+Video Monitoring,Parking count consistency,PASS,Available + Occupied + Uncertain = Total
+Video Monitoring,Valid occupancy percentages,PASS,Expected range: 0 to 100
+Video Monitoring,Valid processing times,PASS,Processing times must be positive
+Video Monitoring,Valid frame sequence,PASS,Sequential frame numbers
+Video Monitoring,Non-negative parking counts,PASS,All parking counts must be non-negative
+Video Monitoring,Occupancy rate consistency,PASS,Occupancy percentage matches occupied count

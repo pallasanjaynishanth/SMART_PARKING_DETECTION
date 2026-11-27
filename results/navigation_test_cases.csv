@@ -1,0 +1,11 @@
+Test Case,Result
+Valid navigation path,PASS
+Correct path distance,PASS
+Invalid destination,PASS
+Invalid entrance,PASS
+Same start and destination,PASS
+All slots occupied,PASS
+All slots uncertain,PASS
+Empty parking layout,PASS
+Unreachable available slot,PASS
+Nearest reachable available slot,PASS

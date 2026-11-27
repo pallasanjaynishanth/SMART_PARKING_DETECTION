@@ -1,0 +1,4 @@
+Method,Total,Available,Occupied,Uncertain,Coverage (%),Empty Reference Match (%),Time (sec)
+Original Masked,13,5,1,7,46.15,38.46,2.072
+Bounding Box,13,2,4,7,46.15,15.38,0.976
+Perspective,13,10,1,2,84.62,76.92,1.108

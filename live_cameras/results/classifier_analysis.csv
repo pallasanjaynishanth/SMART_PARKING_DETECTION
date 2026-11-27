@@ -1,0 +1,14 @@
+Slot,Mobile Occupied Probability,MobileNetV2,SVM Score,HOG-SVM,Hybrid
+P01,0.1192,Available,-0.1102,Available,Available
+P02,0.0004,Available,-0.8385,Available,Available
+P03,1e-04,Available,-0.5864,Available,Available
+P04,0.0,Available,-0.299,Available,Available
+P05,0.0,Available,-0.3977,Available,Available
+P06,1e-04,Available,-0.3234,Available,Available
+P07,0.0028,Available,-0.4004,Available,Available
+P08,0.0192,Available,-0.9673,Available,Available
+P09,1e-04,Available,0.5628,Occupied,Uncertain
+P10,1e-04,Available,0.0596,Occupied,Uncertain
+P11,0.0017,Available,-0.4784,Available,Available
+P12,0.3037,Available,-0.513,Available,Available
+P13,0.8339,Occupied,-0.1212,Available,Occupied

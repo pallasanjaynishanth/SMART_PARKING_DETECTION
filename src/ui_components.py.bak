@@ -1,0 +1,163 @@
+
+import streamlit as st
+import plotly.graph_objects as go
+
+
+def apply_styles():
+
+    st.markdown("""
+    <style>
+
+    .block-container {
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+        max-width: 1500px;
+    }
+
+    [data-testid="stMetric"] {
+        background: #1E293B;
+        border: 1px solid #334155;
+        border-radius: 14px;
+        padding: 20px;
+    }
+
+    [data-testid="stSidebar"] {
+        background: #111C2E;
+    }
+
+    .stButton > button {
+        border-radius: 8px;
+        font-weight: 600;
+        min-height: 42px;
+    }
+
+    .section-description {
+        color: #94A3B8;
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    </style>
+    """, unsafe_allow_html=True)
+
+
+def page_header(title, description):
+
+    st.title(title)
+    st.caption(description)
+
+
+def parking_metrics(summary):
+
+    columns = st.columns(4)
+
+    metrics = [
+        ("Total Slots", "total_slots"),
+        ("Available", "available_count"),
+        ("Occupied", "occupied_count"),
+        ("Uncertain", "uncertain_count")
+    ]
+
+    for column, (label, key) in zip(
+        columns, metrics
+    ):
+        column.metric(label, summary[key])
+
+
+def occupancy_chart(summary):
+
+    figure = go.Figure(
+        data=[
+            go.Pie(
+                labels=[
+                    "Available",
+                    "Occupied",
+                    "Uncertain"
+                ],
+                values=[
+                    summary["available_count"],
+                    summary["occupied_count"],
+                    summary["uncertain_count"]
+                ],
+                hole=0.72,
+                marker=dict(
+                    colors=[
+                        "#22C55E",
+                        "#EF4444",
+                        "#EAB308"
+                    ]
+                ),
+                sort=False
+            )
+        ]
+    )
+
+    figure.update_layout(
+        template="plotly_dark",
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
+        height=340,
+        margin=dict(l=10, r=10, t=20, b=20),
+        legend=dict(orientation="h"),
+        annotations=[
+            dict(
+                text=(
+                    f"{summary['occupancy_rate']}%"
+                    "<br>Occupied"
+                ),
+                x=0.5,
+                y=0.5,
+                font=dict(size=19),
+                showarrow=False
+            )
+        ]
+    )
+
+    return figure
+
+
+def parking_grid(results):
+
+    colors = {
+        "Available": "#22C55E",
+        "Occupied": "#EF4444",
+        "Uncertain": "#EAB308"
+    }
+
+    html = """
+    <div style="
+        display:grid;
+        grid-template-columns:
+            repeat(auto-fill,minmax(65px,1fr));
+        gap:8px;
+    ">
+    """
+
+    for result in results:
+
+        from html import escape
+
+        slot_id = escape(str(result["slot_id"]))
+        status = result["status"]
+        color = colors[status]
+
+        html += f"""
+        <div title="{status}" style="
+            border:1px solid {color};
+            background:{color}22;
+            color:{color};
+            padding:12px 4px;
+            border-radius:7px;
+            text-align:center;
+            font-weight:600;
+        ">
+            P{slot_id}
+        </div>
+        """
+
+    html += "</div>"
+
+    st.markdown(
+        html,
+        unsafe_allow_html=True
+    )

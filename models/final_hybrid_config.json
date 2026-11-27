@@ -1,0 +1,30 @@
+{
+    "project_name": "SmartPark AI",
+    "model": "Hybrid MobileNetV2 + HOG-SVM",
+    "image_size": 128,
+    "mobilenet_threshold": 0.5,
+    "selective_svm_verification": true,
+    "adaptive_preprocessing": false,
+    "labels": {
+        "0": "Available",
+        "1": "Occupied",
+        "-1": "Uncertain"
+    },
+    "colors_bgr": {
+        "Available": [
+            0,
+            255,
+            0
+        ],
+        "Occupied": [
+            0,
+            0,
+            255
+        ],
+        "Uncertain": [
+            0,
+            255,
+            255
+        ]
+    }
+}

@@ -1,0 +1,14 @@
+slot_id,actual_label,actual_status,prediction,predicted_status,result
+14,0,Available,-1,Uncertain,Uncertain
+15,0,Available,0,Available,Correct
+16,0,Available,0,Available,Correct
+17,0,Available,0,Available,Correct
+18,0,Available,0,Available,Correct
+19,0,Available,0,Available,Correct
+20,0,Available,0,Available,Correct
+21,0,Available,0,Available,Correct
+22,0,Available,0,Available,Correct
+23,0,Available,0,Available,Correct
+24,0,Available,0,Available,Correct
+25,0,Available,0,Available,Correct
+26,0,Available,0,Available,Correct

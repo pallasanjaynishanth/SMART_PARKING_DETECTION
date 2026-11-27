@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='utf-8'?>
+<parking id="USC_Camera4">
+    <space id="1">
+        <rotatedRect>
+            <center x="538" y="456" />
+            <size w="63" h="91" />
+            <angle d="-81.63" />
+        </rotatedRect>
+        <contour>
+            <point x="535" y="426" />
+            <point x="588" y="432" />
+            <point x="557" y="491" />
+            <point x="489" y="481" />
+        </contour>
+    </space>
+    <space id="2">
+        <rotatedRect>
+            <center x="602" y="464" />
+            <size w="63" h="82" />
+            <angle d="-82.97" />
+        </rotatedRect>
+        <contour>
+            <point x="588" y="432" />
+            <point x="646" y="438" />
+            <point x="630" y="500" />
+            <point x="557" y="491" />
+        </contour>
+    </space>
+    <space id="3">
+        <rotatedRect>
+            <center x="671" y="472" />
+            <size w="66" h="76" />
+            <angle d="-83.16" />
+        </rotatedRect>
+        <contour>
+            <point x="646" y="438" />
+            <point x="705" y="443" />
+            <point x="705" y="509" />
+            <point x="630" y="500" />
+        </contour>
+    </space>
+    <space id="4">
+        <rotatedRect>
+            <center x="742" y="480" />
+            <size w="66" h="80" />
+            <angle d="-84.09" />
+        </rotatedRect>
+        <contour>
+            <point x="705" y="443" />
+            <point x="763" y="449" />
+            <point x="778" y="517" />
+            <point x="705" y="509" />
+        </contour>
+    </space>
+    <space id="5">
+        <rotatedRect>
+            <center x="805" y="487" />
+            <size w="65" h="91" />
+            <angle d="-12.44" />
+        </rotatedRect>
+        <contour>
+            <point x="763" y="449" />
+            <point x="818" y="455" />
+            <point x="846" y="524" />
+            <point x="778" y="517" />
+        </contour>
+    </space>
+    <space id="6">
+        <rotatedRect>
+            <center x="859" y="494" />
+            <size w="50" h="108" />
+            <angle d="-28.2" />
+        </rotatedRect>
+        <contour>
+            <point x="818" y="455" />
+            <point x="869" y="461" />
+            <point x="906" y="530" />
+            <point x="846" y="524" />
+        </contour>
+    </space>
+    <space id="7">
+        <rotatedRect>
+            <center x="910" y="499" />
+            <size w="40" h="109" />
+            <angle d="-31.7" />
+        </rotatedRect>
+        <contour>
+            <point x="869" y="461" />
+            <point x="914" y="467" />
+            <point x="956" y="535" />
+            <point x="906" y="530" />
+        </contour>
+    </space>
+    <space id="8">
+        <rotatedRect>
+            <center x="954" y="505" />
+            <size w="33" h="108" />
+            <angle d="-35.62" />
+        </rotatedRect>
+        <contour>
+            <point x="914" y="467" />
+            <point x="951" y="472" />
+            <point x="999" y="539" />
+            <point x="956" y="535" />
+        </contour>
+    </space>
+    <space id="9">
+        <rotatedRect>
+            <center x="289" y="821" />
+            <size w="458" h="97" />
+            <angle d="-47.93" />
+        </rotatedRect>
+        <contour>
+            <point x="378" y="651" />
+            <point x="474" y="680" />
+            <point x="230" y="959" />
+            <point x="100" y="959" />
+        </contour>
+    </space>
+    <space id="10">
+        <rotatedRect>
+            <center x="442" y="857" />
+            <size w="433" h="184" />
+            <angle d="-48.83" />
+        </rotatedRect>
+        <contour>
+            <point x="474" y="680" />
+            <point x="595" y="703" />
+            <point x="475" y="959" />
+            <point x="230" y="959" />
+        </contour>
+    </space>
+    <space id="11">
+        <rotatedRect>
+            <center x="620" y="831" />
+            <size w="256" h="290" />
+            <angle d="-90.0" />
+        </rotatedRect>
+        <contour>
+            <point x="595" y="703" />
+            <point x="725" y="716" />
+            <point x="765" y="959" />
+            <point x="475" y="959" />
+        </contour>
+    </space>
+    <space id="12">
+        <rotatedRect>
+            <center x="862" y="838" />
+            <size w="230" h="284" />
+            <angle d="-9.35" />
+        </rotatedRect>
+        <contour>
+            <point x="725" y="716" />
+            <point x="850" y="719" />
+            <point x="998" y="959" />
+            <point x="765" y="959" />
+        </contour>
+    </space>
+    <space id="13">
+        <rotatedRect>
+            <center x="978" y="834" />
+            <size w="102" h="331" />
+            <angle d="-32.83" />
+        </rotatedRect>
+        <contour>
+            <point x="850" y="719" />
+            <point x="959" y="711" />
+            <point x="1110" y="945" />
+            <point x="998" y="959" />
+        </contour>
+    </space>
+</parking>

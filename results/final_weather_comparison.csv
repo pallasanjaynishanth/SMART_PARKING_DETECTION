@@ -1,0 +1,10 @@
+Model,Weather,Samples,Accuracy (%),F1-score (%),False Vacancies,False Vacancy Rate (%)
+HOG + SVM,Sunny,742,98.7871,98.762,0,0.0
+HOG + SVM,Cloudy,453,100.0,100.0,0,0.0
+HOG + SVM,Rainy,305,99.6721,99.7763,0,0.0
+HOG + Random Forest,Sunny,742,98.3827,98.3516,1,0.2786
+HOG + Random Forest,Cloudy,453,99.7792,99.7033,0,0.0
+HOG + Random Forest,Rainy,305,100.0,100.0,0,0.0
+MobileNetV2,Sunny,742,98.7871,98.7552,2,0.5571
+MobileNetV2,Cloudy,453,99.7792,99.7015,1,0.5952
+MobileNetV2,Rainy,305,99.6721,99.7753,1,0.4484

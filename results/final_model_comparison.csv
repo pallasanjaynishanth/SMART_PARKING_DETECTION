@@ -1,0 +1,4 @@
+Model,Accuracy (%),Precision (%),Recall (%),F1-score (%),Correct Predictions,Incorrect Predictions,False Vacancies,False Vacancy Rate (%)
+HOG + SVM,99.3333,98.6842,100.0,99.3377,1490,10,0,0.0
+HOG + Random Forest,99.1333,98.4231,99.8667,99.1396,1487,13,1,0.1333
+MobileNetV2,99.2667,99.0704,99.4667,99.2681,1489,11,4,0.5333

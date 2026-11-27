@@ -1,0 +1,261 @@
+Method,Margin (%),Slot,Prediction
+Perspective Only,0.0,P14,Uncertain
+Perspective Only,0.0,P15,Available
+Perspective Only,0.0,P16,Available
+Perspective Only,0.0,P17,Uncertain
+Perspective Only,0.0,P18,Available
+Perspective Only,0.0,P19,Available
+Perspective Only,0.0,P20,Available
+Perspective Only,0.0,P21,Available
+Perspective Only,0.0,P22,Available
+Perspective Only,0.0,P23,Available
+Perspective Only,0.0,P24,Available
+Perspective Only,0.0,P25,Available
+Perspective Only,0.0,P26,Available
+Perspective Only,2.5,P14,Uncertain
+Perspective Only,2.5,P15,Uncertain
+Perspective Only,2.5,P16,Available
+Perspective Only,2.5,P17,Available
+Perspective Only,2.5,P18,Occupied
+Perspective Only,2.5,P19,Available
+Perspective Only,2.5,P20,Available
+Perspective Only,2.5,P21,Available
+Perspective Only,2.5,P22,Available
+Perspective Only,2.5,P23,Available
+Perspective Only,2.5,P24,Available
+Perspective Only,2.5,P25,Available
+Perspective Only,2.5,P26,Available
+Perspective Only,5.0,P14,Available
+Perspective Only,5.0,P15,Uncertain
+Perspective Only,5.0,P16,Uncertain
+Perspective Only,5.0,P17,Uncertain
+Perspective Only,5.0,P18,Occupied
+Perspective Only,5.0,P19,Occupied
+Perspective Only,5.0,P20,Available
+Perspective Only,5.0,P21,Available
+Perspective Only,5.0,P22,Available
+Perspective Only,5.0,P23,Available
+Perspective Only,5.0,P24,Available
+Perspective Only,5.0,P25,Available
+Perspective Only,5.0,P26,Available
+Perspective Only,7.5,P14,Available
+Perspective Only,7.5,P15,Occupied
+Perspective Only,7.5,P16,Uncertain
+Perspective Only,7.5,P17,Uncertain
+Perspective Only,7.5,P18,Occupied
+Perspective Only,7.5,P19,Occupied
+Perspective Only,7.5,P20,Available
+Perspective Only,7.5,P21,Available
+Perspective Only,7.5,P22,Available
+Perspective Only,7.5,P23,Available
+Perspective Only,7.5,P24,Available
+Perspective Only,7.5,P25,Available
+Perspective Only,7.5,P26,Available
+Perspective Only,10.0,P14,Available
+Perspective Only,10.0,P15,Occupied
+Perspective Only,10.0,P16,Uncertain
+Perspective Only,10.0,P17,Uncertain
+Perspective Only,10.0,P18,Occupied
+Perspective Only,10.0,P19,Occupied
+Perspective Only,10.0,P20,Available
+Perspective Only,10.0,P21,Available
+Perspective Only,10.0,P22,Available
+Perspective Only,10.0,P23,Available
+Perspective Only,10.0,P24,Available
+Perspective Only,10.0,P25,Available
+Perspective Only,10.0,P26,Available
+Lower Row 180,0.0,P14,Available
+Lower Row 180,0.0,P15,Available
+Lower Row 180,0.0,P16,Available
+Lower Row 180,0.0,P17,Uncertain
+Lower Row 180,0.0,P18,Occupied
+Lower Row 180,0.0,P19,Available
+Lower Row 180,0.0,P20,Available
+Lower Row 180,0.0,P21,Available
+Lower Row 180,0.0,P22,Available
+Lower Row 180,0.0,P23,Available
+Lower Row 180,0.0,P24,Available
+Lower Row 180,0.0,P25,Available
+Lower Row 180,0.0,P26,Available
+Lower Row 180,2.5,P14,Available
+Lower Row 180,2.5,P15,Available
+Lower Row 180,2.5,P16,Available
+Lower Row 180,2.5,P17,Uncertain
+Lower Row 180,2.5,P18,Occupied
+Lower Row 180,2.5,P19,Available
+Lower Row 180,2.5,P20,Available
+Lower Row 180,2.5,P21,Available
+Lower Row 180,2.5,P22,Available
+Lower Row 180,2.5,P23,Available
+Lower Row 180,2.5,P24,Available
+Lower Row 180,2.5,P25,Available
+Lower Row 180,2.5,P26,Available
+Lower Row 180,5.0,P14,Available
+Lower Row 180,5.0,P15,Available
+Lower Row 180,5.0,P16,Uncertain
+Lower Row 180,5.0,P17,Uncertain
+Lower Row 180,5.0,P18,Occupied
+Lower Row 180,5.0,P19,Occupied
+Lower Row 180,5.0,P20,Available
+Lower Row 180,5.0,P21,Available
+Lower Row 180,5.0,P22,Available
+Lower Row 180,5.0,P23,Available
+Lower Row 180,5.0,P24,Available
+Lower Row 180,5.0,P25,Available
+Lower Row 180,5.0,P26,Available
+Lower Row 180,7.5,P14,Available
+Lower Row 180,7.5,P15,Occupied
+Lower Row 180,7.5,P16,Occupied
+Lower Row 180,7.5,P17,Uncertain
+Lower Row 180,7.5,P18,Uncertain
+Lower Row 180,7.5,P19,Occupied
+Lower Row 180,7.5,P20,Available
+Lower Row 180,7.5,P21,Available
+Lower Row 180,7.5,P22,Available
+Lower Row 180,7.5,P23,Available
+Lower Row 180,7.5,P24,Available
+Lower Row 180,7.5,P25,Available
+Lower Row 180,7.5,P26,Available
+Lower Row 180,10.0,P14,Available
+Lower Row 180,10.0,P15,Occupied
+Lower Row 180,10.0,P16,Occupied
+Lower Row 180,10.0,P17,Uncertain
+Lower Row 180,10.0,P18,Uncertain
+Lower Row 180,10.0,P19,Occupied
+Lower Row 180,10.0,P20,Available
+Lower Row 180,10.0,P21,Available
+Lower Row 180,10.0,P22,Available
+Lower Row 180,10.0,P23,Available
+Lower Row 180,10.0,P24,Available
+Lower Row 180,10.0,P25,Available
+Lower Row 180,10.0,P26,Available
+Upper Row 180,0.0,P14,Uncertain
+Upper Row 180,0.0,P15,Available
+Upper Row 180,0.0,P16,Available
+Upper Row 180,0.0,P17,Uncertain
+Upper Row 180,0.0,P18,Available
+Upper Row 180,0.0,P19,Uncertain
+Upper Row 180,0.0,P20,Available
+Upper Row 180,0.0,P21,Available
+Upper Row 180,0.0,P22,Available
+Upper Row 180,0.0,P23,Available
+Upper Row 180,0.0,P24,Available
+Upper Row 180,0.0,P25,Available
+Upper Row 180,0.0,P26,Available
+Upper Row 180,2.5,P14,Uncertain
+Upper Row 180,2.5,P15,Uncertain
+Upper Row 180,2.5,P16,Available
+Upper Row 180,2.5,P17,Available
+Upper Row 180,2.5,P18,Occupied
+Upper Row 180,2.5,P19,Available
+Upper Row 180,2.5,P20,Available
+Upper Row 180,2.5,P21,Available
+Upper Row 180,2.5,P22,Available
+Upper Row 180,2.5,P23,Available
+Upper Row 180,2.5,P24,Available
+Upper Row 180,2.5,P25,Available
+Upper Row 180,2.5,P26,Available
+Upper Row 180,5.0,P14,Available
+Upper Row 180,5.0,P15,Uncertain
+Upper Row 180,5.0,P16,Uncertain
+Upper Row 180,5.0,P17,Uncertain
+Upper Row 180,5.0,P18,Occupied
+Upper Row 180,5.0,P19,Uncertain
+Upper Row 180,5.0,P20,Available
+Upper Row 180,5.0,P21,Available
+Upper Row 180,5.0,P22,Available
+Upper Row 180,5.0,P23,Available
+Upper Row 180,5.0,P24,Available
+Upper Row 180,5.0,P25,Available
+Upper Row 180,5.0,P26,Available
+Upper Row 180,7.5,P14,Available
+Upper Row 180,7.5,P15,Occupied
+Upper Row 180,7.5,P16,Uncertain
+Upper Row 180,7.5,P17,Uncertain
+Upper Row 180,7.5,P18,Occupied
+Upper Row 180,7.5,P19,Occupied
+Upper Row 180,7.5,P20,Available
+Upper Row 180,7.5,P21,Available
+Upper Row 180,7.5,P22,Available
+Upper Row 180,7.5,P23,Available
+Upper Row 180,7.5,P24,Available
+Upper Row 180,7.5,P25,Available
+Upper Row 180,7.5,P26,Available
+Upper Row 180,10.0,P14,Available
+Upper Row 180,10.0,P15,Occupied
+Upper Row 180,10.0,P16,Uncertain
+Upper Row 180,10.0,P17,Uncertain
+Upper Row 180,10.0,P18,Occupied
+Upper Row 180,10.0,P19,Occupied
+Upper Row 180,10.0,P20,Available
+Upper Row 180,10.0,P21,Available
+Upper Row 180,10.0,P22,Available
+Upper Row 180,10.0,P23,Available
+Upper Row 180,10.0,P24,Available
+Upper Row 180,10.0,P25,Available
+Upper Row 180,10.0,P26,Available
+All Slots 180,0.0,P14,Available
+All Slots 180,0.0,P15,Available
+All Slots 180,0.0,P16,Available
+All Slots 180,0.0,P17,Uncertain
+All Slots 180,0.0,P18,Occupied
+All Slots 180,0.0,P19,Uncertain
+All Slots 180,0.0,P20,Available
+All Slots 180,0.0,P21,Available
+All Slots 180,0.0,P22,Available
+All Slots 180,0.0,P23,Available
+All Slots 180,0.0,P24,Available
+All Slots 180,0.0,P25,Available
+All Slots 180,0.0,P26,Available
+All Slots 180,2.5,P14,Available
+All Slots 180,2.5,P15,Available
+All Slots 180,2.5,P16,Available
+All Slots 180,2.5,P17,Uncertain
+All Slots 180,2.5,P18,Occupied
+All Slots 180,2.5,P19,Available
+All Slots 180,2.5,P20,Available
+All Slots 180,2.5,P21,Available
+All Slots 180,2.5,P22,Available
+All Slots 180,2.5,P23,Available
+All Slots 180,2.5,P24,Available
+All Slots 180,2.5,P25,Available
+All Slots 180,2.5,P26,Available
+All Slots 180,5.0,P14,Available
+All Slots 180,5.0,P15,Available
+All Slots 180,5.0,P16,Uncertain
+All Slots 180,5.0,P17,Uncertain
+All Slots 180,5.0,P18,Occupied
+All Slots 180,5.0,P19,Uncertain
+All Slots 180,5.0,P20,Available
+All Slots 180,5.0,P21,Available
+All Slots 180,5.0,P22,Available
+All Slots 180,5.0,P23,Available
+All Slots 180,5.0,P24,Available
+All Slots 180,5.0,P25,Available
+All Slots 180,5.0,P26,Available
+All Slots 180,7.5,P14,Available
+All Slots 180,7.5,P15,Occupied
+All Slots 180,7.5,P16,Occupied
+All Slots 180,7.5,P17,Uncertain
+All Slots 180,7.5,P18,Uncertain
+All Slots 180,7.5,P19,Occupied
+All Slots 180,7.5,P20,Available
+All Slots 180,7.5,P21,Available
+All Slots 180,7.5,P22,Available
+All Slots 180,7.5,P23,Available
+All Slots 180,7.5,P24,Available
+All Slots 180,7.5,P25,Available
+All Slots 180,7.5,P26,Available
+All Slots 180,10.0,P14,Available
+All Slots 180,10.0,P15,Occupied
+All Slots 180,10.0,P16,Occupied
+All Slots 180,10.0,P17,Uncertain
+All Slots 180,10.0,P18,Uncertain
+All Slots 180,10.0,P19,Occupied
+All Slots 180,10.0,P20,Available
+All Slots 180,10.0,P21,Available
+All Slots 180,10.0,P22,Available
+All Slots 180,10.0,P23,Available
+All Slots 180,10.0,P24,Available
+All Slots 180,10.0,P25,Available
+All Slots 180,10.0,P26,Available

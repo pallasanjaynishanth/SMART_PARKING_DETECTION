@@ -1,0 +1,11 @@
+Test Case,Result
+Input video exists,PASS
+Output video exists,PASS
+Frames processed,PASS
+All input frames processed,PASS
+Valid parking counts,PASS
+No negative counts,PASS
+Valid occupancy percentage,PASS
+No recommendation when parking unavailable,PASS
+Positive processing time,PASS
+Occupancy history saved,PASS

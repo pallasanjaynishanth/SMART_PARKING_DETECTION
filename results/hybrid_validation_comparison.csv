@@ -1,0 +1,4 @@
+Model,Coverage (%),Accepted Accuracy (%),Uncertain Slots,False Vacancies,False Vacancy Rate (%),Available Slot Recall (%)
+HOG + SVM,100.0,99.66666666666667,0,4,0.5333333333333333,99.86666666666667
+MobileNetV2,100.0,100.0,0,0,0.0,100.0
+Hybrid SmartPark AI,99.93333333333332,100.0,1,0,0.0,99.86666666666667

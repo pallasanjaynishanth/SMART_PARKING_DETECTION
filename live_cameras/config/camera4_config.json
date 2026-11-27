@@ -1,0 +1,41 @@
+{
+    "camera_id": "Cam4",
+    "camera_name": "USC Camera 4",
+    "location": "Golden Spur Parking Lot",
+    "source_type": "periodic_snapshot",
+    "resolution": {
+        "width": 1280,
+        "height": 960
+    },
+    "total_slots": 13,
+    "layout_path": "live_cameras/layouts/camera4_layout.xml",
+    "preprocessing": {
+        "method": "perspective",
+        "image_size": 128,
+        "rotation_degrees": 180,
+        "rotation_slots": [
+            9,
+            10,
+            11,
+            12,
+            13
+        ],
+        "inner_margin": 0.0
+    },
+    "model": {
+        "type": "MobileNetV2 + HOG-SVM",
+        "threshold": 0.5,
+        "selective_verification": true
+    },
+    "reference_test": {
+        "total_slots": 13,
+        "available": 11,
+        "occupied": 1,
+        "uncertain": 1,
+        "reference_match_percent": 84.62,
+        "coverage_percent": 92.31
+    },
+    "validation_status": "experimental",
+    "independent_validation_completed": false,
+    "driver_recommendations_enabled": false
+}

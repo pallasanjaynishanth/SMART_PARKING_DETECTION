@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<parking id="USC_Camera4">
+    <space id="14" occupied="0">
+        <contour>
+            <point x="822" y="683" />
+            <point x="918" y="651" />
+            <point x="1215" y="959" />
+            <point x="1022" y="959" />
+        </contour>
+    </space>
+    <space id="15" occupied="0">
+        <contour>
+            <point x="696" y="708" />
+            <point x="822" y="683" />
+            <point x="1022" y="959" />
+            <point x="794" y="959" />
+        </contour>
+    </space>
+    <space id="16" occupied="0">
+        <contour>
+            <point x="556" y="721" />
+            <point x="696" y="708" />
+            <point x="794" y="959" />
+            <point x="521" y="959" />
+        </contour>
+    </space>
+    <space id="17" occupied="0">
+        <contour>
+            <point x="424" y="725" />
+            <point x="556" y="721" />
+            <point x="521" y="959" />
+            <point x="290" y="959" />
+        </contour>
+    </space>
+    <space id="18" occupied="0">
+        <contour>
+            <point x="310" y="719" />
+            <point x="424" y="725" />
+            <point x="290" y="959" />
+            <point x="148" y="959" />
+        </contour>
+    </space>
+    <space id="19" occupied="0">
+        <contour>
+            <point x="695" y="419" />
+            <point x="749" y="413" />
+            <point x="800" y="475" />
+            <point x="721" y="485" />
+        </contour>
+    </space>
+    <space id="20" occupied="0">
+        <contour>
+            <point x="631" y="425" />
+            <point x="695" y="419" />
+            <point x="721" y="485" />
+            <point x="642" y="495" />
+        </contour>
+    </space>
+    <space id="21" occupied="0">
+        <contour>
+            <point x="568" y="434" />
+            <point x="631" y="425" />
+            <point x="642" y="495" />
+            <point x="566" y="503" />
+        </contour>
+    </space>
+    <space id="22" occupied="0">
+        <contour>
+            <point x="511" y="442" />
+            <point x="568" y="434" />
+            <point x="566" y="503" />
+            <point x="490" y="512" />
+        </contour>
+    </space>
+    <space id="23" occupied="0">
+        <contour>
+            <point x="457" y="451" />
+            <point x="511" y="442" />
+            <point x="490" y="512" />
+            <point x="421" y="520" />
+        </contour>
+    </space>
+    <space id="24" occupied="0">
+        <contour>
+            <point x="406" y="460" />
+            <point x="457" y="451" />
+            <point x="421" y="520" />
+            <point x="360" y="527" />
+        </contour>
+    </space>
+    <space id="25" occupied="0">
+        <contour>
+            <point x="358" y="468" />
+            <point x="406" y="460" />
+            <point x="360" y="527" />
+            <point x="309" y="532" />
+        </contour>
+    </space>
+    <space id="26" occupied="0">
+        <contour>
+            <point x="314" y="475" />
+            <point x="358" y="468" />
+            <point x="309" y="532" />
+            <point x="264" y="538" />
+        </contour>
+    </space>
+</parking>

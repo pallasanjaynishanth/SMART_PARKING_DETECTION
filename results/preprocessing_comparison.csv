@@ -1,0 +1,3 @@
+Method,Accuracy (%),F1-score (%)
+Original MobileNetV2,100.0,100.0
+Adaptive CLAHE + MobileNetV2,99.13333333333333,99.1407799074686

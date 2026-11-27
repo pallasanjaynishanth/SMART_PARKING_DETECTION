@@ -1,0 +1,53 @@
+Method,Slot,Prediction
+Perspective Only,P14,Uncertain
+Perspective Only,P15,Available
+Perspective Only,P16,Available
+Perspective Only,P17,Uncertain
+Perspective Only,P18,Available
+Perspective Only,P19,Available
+Perspective Only,P20,Available
+Perspective Only,P21,Available
+Perspective Only,P22,Available
+Perspective Only,P23,Available
+Perspective Only,P24,Available
+Perspective Only,P25,Available
+Perspective Only,P26,Available
+Lower Row 180,P14,Available
+Lower Row 180,P15,Available
+Lower Row 180,P16,Available
+Lower Row 180,P17,Uncertain
+Lower Row 180,P18,Occupied
+Lower Row 180,P19,Available
+Lower Row 180,P20,Available
+Lower Row 180,P21,Available
+Lower Row 180,P22,Available
+Lower Row 180,P23,Available
+Lower Row 180,P24,Available
+Lower Row 180,P25,Available
+Lower Row 180,P26,Available
+Upper Row 180,P14,Uncertain
+Upper Row 180,P15,Available
+Upper Row 180,P16,Available
+Upper Row 180,P17,Uncertain
+Upper Row 180,P18,Available
+Upper Row 180,P19,Uncertain
+Upper Row 180,P20,Available
+Upper Row 180,P21,Available
+Upper Row 180,P22,Available
+Upper Row 180,P23,Available
+Upper Row 180,P24,Available
+Upper Row 180,P25,Available
+Upper Row 180,P26,Available
+All Slots 180,P14,Available
+All Slots 180,P15,Available
+All Slots 180,P16,Available
+All Slots 180,P17,Uncertain
+All Slots 180,P18,Occupied
+All Slots 180,P19,Uncertain
+All Slots 180,P20,Available
+All Slots 180,P21,Available
+All Slots 180,P22,Available
+All Slots 180,P23,Available
+All Slots 180,P24,Available
+All Slots 180,P25,Available
+All Slots 180,P26,Available

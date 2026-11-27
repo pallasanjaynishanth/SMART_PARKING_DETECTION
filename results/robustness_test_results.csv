@@ -1,0 +1,13 @@
+Condition,Model,Coverage (%),Accepted Accuracy (%),Uncertain Slots,False Vacancies,False Vacancy Rate (%),Available Slot Recall (%)
+Original,Original MobileNetV2,100.0,99.2667,0,4,0.5333,99.0667
+Original,Proposed SmartPark AI,100.0,99.2667,0,4,0.5333,99.0667
+Low Light,Original MobileNetV2,100.0,96.8,0,1,0.1333,93.7333
+Low Light,Proposed SmartPark AI,99.9333,96.7979,1,1,0.1333,93.6
+Bright Light,Original MobileNetV2,100.0,99.0667,0,8,1.0667,99.2
+Bright Light,Proposed SmartPark AI,100.0,99.0667,0,8,1.0667,99.2
+Blur,Original MobileNetV2,100.0,99.0,0,0,0.0,98.0
+Blur,Proposed SmartPark AI,99.9333,98.9993,1,0,0.0,97.8667
+Noise,Original MobileNetV2,100.0,75.4,0,0,0.0,50.8
+Noise,Proposed SmartPark AI,99.8,75.4175,3,0,0.0,50.5333
+Low Resolution,Original MobileNetV2,100.0,96.2667,0,0,0.0,92.5333
+Low Resolution,Proposed SmartPark AI,99.8667,96.3284,2,0,0.0,92.4

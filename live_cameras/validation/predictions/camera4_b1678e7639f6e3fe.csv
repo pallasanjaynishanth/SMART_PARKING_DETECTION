@@ -1,0 +1,14 @@
+slot_id,prediction,predicted_status
+1,0,Available
+2,0,Available
+3,0,Available
+4,0,Available
+5,0,Available
+6,0,Available
+7,0,Available
+8,1,Occupied
+9,0,Available
+10,-1,Uncertain
+11,0,Available
+12,0,Available
+13,0,Available

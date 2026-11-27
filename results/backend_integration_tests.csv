@@ -1,0 +1,14 @@
+Test Case,Result
+MobileNetV2 loaded,PASS
+SVM loaded,PASS
+Correct HOG dimensions,PASS
+Demo dataset available,PASS
+Parking slots detected,PASS
+Valid parking counts,PASS
+Valid prediction labels,PASS
+Valid output image,PASS
+Valid recommendations,PASS
+Recommendation when available,PASS
+Correct A* recommendation,PASS
+Correct A* path distance,PASS
+Correct A* navigation path,PASS

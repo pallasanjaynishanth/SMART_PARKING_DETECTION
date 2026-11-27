@@ -1,0 +1,12 @@
+{
+    "model": "MobileNetV2",
+    "image_size": 128,
+    "available_threshold": 0.49,
+    "occupied_threshold": 0.51,
+    "adaptive_preprocessing": false,
+    "labels": {
+        "0": "Available",
+        "1": "Occupied",
+        "-1": "Uncertain"
+    }
+}

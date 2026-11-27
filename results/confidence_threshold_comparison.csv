@@ -1,0 +1,7 @@
+Coverage (%),Accepted Accuracy (%),Uncertain Slots,False Vacancies,False Vacancy Rate (%),Available Slot Recall (%),Available Threshold,Occupied Threshold
+99.1333,100.0,13,0,0.0,99.6,0.05,0.95
+99.4,100.0,9,0,0.0,99.8667,0.1,0.9
+99.7333,100.0,4,0,0.0,100.0,0.2,0.8
+99.7333,100.0,4,0,0.0,100.0,0.3,0.7
+99.8667,100.0,2,0,0.0,100.0,0.4,0.6
+100.0,100.0,0,0,0.0,100.0,0.49,0.51

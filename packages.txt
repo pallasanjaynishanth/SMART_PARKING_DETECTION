@@ -1,0 +1,2 @@
+graphviz
+libglib2.0-0

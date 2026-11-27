@@ -1,0 +1,5 @@
+Method,Available,Occupied,Uncertain,Coverage (%),Reference Match (%),Accepted Accuracy (%),Time (s)
+Perspective Only,11,0,2,84.62,84.62,100.0,0.906
+Lower Row 180,11,1,1,92.31,84.62,91.67,0.84
+Upper Row 180,10,0,3,76.92,76.92,100.0,0.999
+All Slots 180,10,1,2,84.62,76.92,90.91,0.506

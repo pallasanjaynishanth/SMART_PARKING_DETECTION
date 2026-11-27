@@ -1,0 +1,9 @@
+Test Case,Expected,Actual,Result
+All available,"['1', '2']","['1', '2']",PASS
+All occupied,[],[],PASS
+All uncertain,[],[],PASS
+Mixed parking status,['1'],['1'],PASS
+Single available,['2'],['2'],PASS
+Multiple available,"['1', '2']","['1', '2']",PASS
+Empty layout,[],[],PASS
+Equal distances,"['1', '5']","['1', '5']",PASS

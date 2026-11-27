@@ -1,0 +1,27 @@
+test_name,status,details
+AI engine initialization,PASS,
+PUCPR: Detection,PASS,100 detected slots
+PUCPR: Count consistency,PASS,
+PUCPR: Valid predictions,PASS,
+PUCPR: Safe recommendations,PASS,87 recommendations
+PUCPR: Recommendation ordering,PASS,
+UFPR04: Detection,PASS,28 detected slots
+UFPR04: Count consistency,PASS,
+UFPR04: Valid predictions,PASS,
+UFPR04: Safe recommendations,PASS,0 recommendations
+UFPR04: Recommendation ordering,PASS,
+UFPR05: Detection,PASS,40 detected slots
+UFPR05: Count consistency,PASS,
+UFPR05: Valid predictions,PASS,
+UFPR05: Safe recommendations,PASS,40 recommendations
+UFPR05: Recommendation ordering,PASS,
+A*: Default shortest path,PASS,"['Entrance', 'A', 'B', 'C', 'Slot_3']"
+A*: Path distance,PASS,500.0
+A*: Invalid destination handling,PASS,
+A*: Same start and destination,PASS,
+Navigation: Default layout,PASS,"Expected: 3, Actual: 3"
+Navigation: All occupied,PASS,"Expected: None, Actual: None"
+Navigation: All uncertain,PASS,"Expected: None, Actual: None"
+Navigation: All available,PASS,"Expected: 1, Actual: 1"
+Navigation: Only P8 available,PASS,"Expected: 8, Actual: 8"
+Navigation: Unreachable slot exclusion,PASS,

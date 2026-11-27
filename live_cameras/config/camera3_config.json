@@ -1,0 +1,78 @@
+{
+    "camera_id": "Cam3",
+    "camera_name": "USC Camera 3",
+    "location": "Golden Spur Parking Lot",
+    "source_type": "periodic_snapshot",
+    "resolution": {
+        "width": 1280,
+        "height": 960
+    },
+    "total_slots": 13,
+    "slot_ids": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+    ],
+    "layout_path": "live_cameras/layouts/camera3_layout.xml",
+    "preprocessing": {
+        "method": "perspective",
+        "image_size": 128,
+        "rotation_degrees": 0,
+        "rotation_slots": [],
+        "inner_margin": 0.0
+    },
+    "model": {
+        "type": "MobileNetV2 + HOG-SVM",
+        "threshold": 0.5,
+        "selective_verification": true
+    },
+    "reference_test": {
+        "total_slots": 13,
+        "available": 11,
+        "occupied": 0,
+        "uncertain": 2,
+        "uncertain_slots": [
+            14,
+            17
+        ],
+        "reference_match_percent": 84.62,
+        "coverage_percent": 84.62,
+        "accepted_accuracy_percent": 100.0,
+        "false_occupied": 0
+    },
+    "validation_status": "experimental",
+    "independent_validation_completed": false,
+    "driver_recommendations_enabled": false,
+    "independent_validation": {
+        "snapshot": "camera3_b1d426da31f79b7b.png",
+        "total_slots": 13,
+        "actual_available": 13,
+        "actual_occupied": 0,
+        "correct": 12,
+        "incorrect": 0,
+        "uncertain": 1,
+        "uncertain_slots": [
+            14
+        ],
+        "overall_match_percent": 92.31,
+        "coverage_percent": 92.31,
+        "accepted_accuracy_percent": 100.0,
+        "available_recall_percent": 92.31,
+        "occupied_recall_percent": null,
+        "false_vacancies": 0,
+        "false_occupied": 0,
+        "prediction_time_seconds": 5.422
+    },
+    "independent_empty_snapshot_tested": true,
+    "occupied_space_validation_completed": false
+}
