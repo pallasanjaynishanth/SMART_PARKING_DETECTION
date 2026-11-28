@@ -50,6 +50,8 @@ def initialize_state(engine, project_dir):
 
 def update_camera(state, camera_id):
 
+    from src.camera_events import record_event
+    was_failed = camera_id in state["errors"]
     state["last_attempt"][camera_id] = time.time()
 
     try:
@@ -64,6 +66,13 @@ def update_camera(state, camera_id):
             timezone.utc
         ).isoformat()
 
+        from src.parking_data import publish_output
+        publish_output(
+            st.session_state,
+            camera_id,
+            output,
+            received_at=output.get('received_at')
+        )
         state["outputs"][camera_id] = output
 
         state["last_success"][camera_id] = now
@@ -99,11 +108,23 @@ def update_camera(state, camera_id):
 
             state["history"] = state["history"][-1000:]
 
+        event = "recovered" if was_failed else (
+            "updated" if output["snapshot_updated"]
+            else "unchanged"
+        )
+        record_event(state, camera_id, event, now)
+
         return True
 
     except Exception as error:
 
+        from src.parking_data import invalidate_source
+        invalidate_source(
+            st.session_state,
+            camera_id
+        )
         state["errors"][camera_id] = str(error)
+        record_event(state, camera_id, "failed")
 
         return False
 
@@ -170,7 +191,7 @@ def display_camera(state, camera_id):
         st.image(
             output["original_image"],
             channels="BGR",
-            use_container_width=True
+            width="stretch"
         )
 
     with right:
@@ -180,7 +201,7 @@ def display_camera(state, camera_id):
         st.image(
             output["image"],
             channels="BGR",
-            use_container_width=True
+            width="stretch"
         )
 
     parking_grid(output["results"])
@@ -284,7 +305,8 @@ def render_online_camera_page(engine, project_dir):
         manual = st.button(
             "Fetch Latest Camera Images",
             type="primary",
-            use_container_width=True,
+            width="stretch",
+            disabled=not permission,
             key="online_fetch_now"
         )
 
@@ -299,11 +321,17 @@ def render_online_camera_page(engine, project_dir):
             ) >= REFRESH_SECONDS
         ]
 
-        targets = (
-            selected if manual
-            else due if auto_enabled
-            else []
+        from src.camera_events import request_targets
+        targets = request_targets(
+            selected,
+            state["last_attempt"],
+            now,
+            permission,
+            manual,
+            auto_enabled
         )
+        if manual and permission and not targets:
+            st.info("Please wait until the five-minute request interval has elapsed.")
 
         for camera_id in targets:
 
@@ -369,7 +397,7 @@ def render_online_camera_page(engine, project_dir):
 
                 st.plotly_chart(
                     occupancy_chart(summary),
-                    use_container_width=True
+                    width="stretch"
                 )
 
                 parking_grid(results)
@@ -436,7 +464,7 @@ def render_online_camera_page(engine, project_dir):
                     columns=["snapshot_hash"]
                 ),
                 hide_index=True,
-                use_container_width=True
+                width="stretch"
             )
 
             st.download_button(

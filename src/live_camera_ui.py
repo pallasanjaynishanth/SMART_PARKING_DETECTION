@@ -298,7 +298,7 @@ def display_camera_output(
         st.image(
             output["original_image"],
             channels="BGR",
-            use_container_width=True
+            width="stretch"
         )
 
     with right:
@@ -308,7 +308,7 @@ def display_camera_output(
         st.image(
             output["image"],
             channels="BGR",
-            use_container_width=True
+            width="stretch"
         )
 
     st.markdown("**Parking Slot Status**")
@@ -484,7 +484,7 @@ def render_saved_camera_page(engine, project_dir):
     if st.button(
         "Run CCTV Detection",
         type="primary",
-        use_container_width=True,
+        width="stretch",
         key="multi_cctv_detect",
         disabled=(
             len(selected_paths)
@@ -609,7 +609,7 @@ def render_saved_camera_page(engine, project_dir):
 
         st.plotly_chart(
             occupancy_chart(summary),
-            use_container_width=True
+            width="stretch"
         )
 
     with right:
@@ -705,7 +705,7 @@ def render_saved_camera_page(engine, project_dir):
     st.dataframe(
         filtered,
         hide_index=True,
-        use_container_width=True
+        width="stretch"
     )
 
     # -------------------------------------
@@ -774,7 +774,7 @@ def render_saved_camera_page(engine, project_dir):
                 columns=["snapshot_hash"]
             ),
             hide_index=True,
-            use_container_width=True
+            width="stretch"
         )
 
     else:

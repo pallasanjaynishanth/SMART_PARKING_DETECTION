@@ -66,7 +66,7 @@ def draw_navigation_map(
             70,
             facecolor=color,
             edgecolor=(
-                "#22D3EE" if is_recommended else color
+                "#0284C7" if is_recommended else color
             ),
             alpha=0.65,
             linewidth=4 if is_recommended else 2,
@@ -93,7 +93,7 @@ def draw_navigation_map(
     ax.scatter(
         ex,
         ey,
-        color="#22D3EE",
+        color="#0284C7",
         s=130,
         zorder=6
     )
@@ -123,7 +123,7 @@ def draw_navigation_map(
                 xytext=(x1, y1),
                 arrowprops={
                     "arrowstyle": "->",
-                    "color": "#22D3EE",
+                    "color": "#0284C7",
                     "lw": 3
                 },
                 zorder=4
