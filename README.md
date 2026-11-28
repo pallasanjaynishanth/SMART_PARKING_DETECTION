@@ -21,6 +21,7 @@ vision and intelligent route planning.
 - Model performance analytics
 - System testing and evaluation
 - CSV and JSON report downloads
+## Demo Link: https://smart-parking-detection.streamlit.app/
 
 ## Technologies
 
