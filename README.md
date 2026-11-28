@@ -5,6 +5,7 @@
 SmartPark AI is an AI-powered smart parking management
 system using deep learning, machine learning, computer
 vision and intelligent route planning.
+## Demo Link: https://smart-parking-detection.streamlit.app/
 
 ## Features
 
