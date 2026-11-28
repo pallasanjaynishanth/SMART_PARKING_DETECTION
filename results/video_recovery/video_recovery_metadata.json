@@ -1,0 +1,51 @@
+{
+  "created_at_utc": "2026-11-28T07:23:16.006044+00:00",
+  "source_type": "recorded_video",
+  "historical_only": true,
+  "video": "videos/parking_demo.mp4",
+  "video_sha256": "ccdfc501c68a75d099fb6e3427a43db563bb548c1760d900ed2672276e9bba6b",
+  "layout": "demo_data/PUCPR/Cloudy/2012-09-28_07_16_00.xml",
+  "layout_sha256": "248e7ea5d5b0037c5c7a3f0d4ed4d8b58e55ffd6410f5c669b04cfb0599f47bd",
+  "engine_sha256": "b3bc9123d7958f2b22033aed884c5df1acd13771afa393a36b7395e108df6d82",
+  "source_hashes": {
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/recovered_functions.py": "e4deff11b02cab526ee619e9b7894421f224471a12509ebc6bc189cb8c4f9821",
+    "src/parking_engine.py": "b3bc9123d7958f2b22033aed884c5df1acd13771afa393a36b7395e108df6d82",
+    "src/navigation_ui.py": "803d9d6cae713e693321e70211545f4d381d6c533340e17982c1648fed0d623c",
+    "src/ui_components.py": "e55b125111bf3c6daa268430a440b3aafdfa5baa6a3eac4724bdd245f5f60744",
+    "src/live_camera.py": "1de528808447f78b5cf0fad68e23e33bd4a66f4781b726253bf4910d082d3ebd",
+    "src/online_camera_ui.py": "fc343ab5cfc81d681677a1dccec7966e9c52c8fcbb4cb306e5313552fa6208f4",
+    "src/live_camera_ui.py": "478f483f9a4cf89d92449f2e6a03e08c849cd489be708399af16347964937580",
+    "src/cctv_accuracy.py": "70148e2308ce0d0ab9b63425a9a7d7e79dc175280625de1513234bdf84f1e495",
+    "src/design_system.py": "9376e032dce4e6480df6eddc5da69d6d93612384bfde0c13edad6c10e1907a5d",
+    "src/website_navigation.py": "a3ecec9800abf5f05d5741c4ca6dd7791003b09d85f6c0e54b390a51d7290ed3",
+    "src/homepage.py": "ac8567421d57e7ec2661a5bfe0d756772aacb6ca90433c1fd51b0bfbe55d2ab4",
+    "src/parking_data.py": "c49d779669e306ab949460e584168954d8cfe780727b1a963f42fc2aee4e39f1",
+    "src/dashboard_data_ui.py": "9526dd4e416b74ccf413a79a9e206a5668912394d1d36b8edd5aa58c64bacf90",
+    "src/live_analytics.py": "a338aa5600c82b8fff8ab107b647f0a979618ede4eaefadb66538aa18d56df78",
+    "src/camera_events.py": "3ff20c21cd3260051be8b96188344d13f0314098412f03f154bf28874da1431b"
+  },
+  "model_hashes": {
+    "models/svm_model.joblib": "4a1dfb70e70d4cddae982d5b408cba1974074e571b0edd12acafb3139a7848a9",
+    "models/random_forest_model.joblib": "4912ad814af276438825d96e54de0d6496e1ef10131c743180e198081e577feb",
+    "models/mobilenetv2_best.keras": "ebb66c9debcd4919d435f67bcbd694592c007552a9f0daa93b1791ac9d125c4c",
+    "models/mobilenetv2_model.keras": "39bdb58395065767ba36e3b09fd983209a742a2bcaa5817f0309b258a54d4383",
+    "models/model_config.json": "3c2de6f19bb3132d5268eff5790a55bd8ffbc7ea17ca540fd44d96167bedb544",
+    "models/final_hybrid_config.json": "10bbbcd429c5edf7f62562591606486556ed2231bd8ad4a30a6fb69f4ebc01b7"
+  },
+  "original_history_sha256": "f4e0fbb756516ab50276d77ed8e0d749433c2559c18f93b7e5971dccb2fbe490",
+  "frame_count": 60,
+  "fps": 2.0,
+  "resolution": [
+    1280,
+    720
+  ],
+  "parking_spaces": 100,
+  "classification_records": 6000,
+  "historical_count_matches": 53,
+  "historical_count_agreement_percent": 88.33333333333333,
+  "average_processing_seconds": 1.9599300505666937,
+  "independent_accuracy_validation": false,
+  "recommendations_enabled": false,
+  "navigation_enabled": false
+}

@@ -33,3 +33,23 @@ credentials.json
 service_account.json
 *.pem
 *.key
+
+# SmartPark development and credential exclusions
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+.streamlit/secrets.toml
+credentials.json
+service_account.json
+*.pem
+*.key
+*.log
+*.tmp
+*.bak
+backups/
+results/redesign_audit/
+results/deployment_reports/
